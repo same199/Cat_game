@@ -10,10 +10,10 @@ import UIKit
 class ViewController: UIViewController {
     
     @IBOutlet weak var catButton: UIButton!
-    let buttonSize: CGFloat = 100
+    let buttonSize: CGFloat = 125
     override func viewDidLoad() {
         super.viewDidLoad()
-        catButton.setTitle("Pi pi", for: .normal)
+        catButton.setTitle("Mouse", for: .normal)
     }
     
     override func viewDidLayoutSubviews() {
